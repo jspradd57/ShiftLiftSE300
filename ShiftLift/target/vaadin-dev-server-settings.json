@@ -1,0 +1,18 @@
+{
+  "frontendFolder": "C:/Users/22pab/OneDrive/Documents/SE300/ShiftLift/./src/main/frontend",
+  "themeFolder": "themes",
+  "themeResourceFolder": "C:/Users/22pab/OneDrive/Documents/SE300/ShiftLift/./src/main/frontend/generated/jar-resources",
+  "staticOutput": "C:/Users/22pab/OneDrive/Documents/SE300/ShiftLift/target/classes/META-INF/VAADIN/webapp/VAADIN/static",
+  "generatedFolder": "generated",
+  "statsOutput": "C:\\Users\\22pab\\OneDrive\\Documents\\SE300\\ShiftLift\\target\\classes\\META-INF\\VAADIN\\config",
+  "frontendBundleOutput": "C:\\Users\\22pab\\OneDrive\\Documents\\SE300\\ShiftLift\\target\\classes\\META-INF\\VAADIN\\webapp",
+  "devBundleOutput": "C:/Users/22pab/OneDrive/Documents/SE300/ShiftLift/target/dev-bundle/webapp",
+  "devBundleStatsOutput": "C:/Users/22pab/OneDrive/Documents/SE300/ShiftLift/target/dev-bundle/config",
+  "i18nOutput": "target/classes/vaadin-i18n",
+  "jarResourcesFolder": "C:/Users/22pab/OneDrive/Documents/SE300/ShiftLift/./src/main/frontend/generated/jar-resources",
+  "themeName": "default",
+  "clientServiceWorkerSource": "C:\\Users\\22pab\\OneDrive\\Documents\\SE300\\ShiftLift\\target\\sw.ts",
+  "pwaEnabled": false,
+  "offlineEnabled": false,
+  "offlinePath": "'offline.html'"
+}
